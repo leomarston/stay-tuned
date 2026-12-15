@@ -1,5 +1,18 @@
 # Stay Tuned
 
+**[▶ Play this GitHub Pages copy](https://leomarston.github.io/stay-tuned/)** · [Kevin Ngo’s original project](https://github.com/kevintngo/stay-tuned)
+
+## Gameplay gallery
+
+Frames from the creator’s in-game trailer.
+
+<a href="stay-tuned-4.jpg"><img src="stay-tuned-4.jpg" width="48%" alt="Gameplay scene 1"></a>
+<a href="stay-tuned-9.jpg"><img src="stay-tuned-9.jpg" width="48%" alt="Gameplay scene 2"></a>
+<a href="stay-tuned-15.jpg"><img src="stay-tuned-15.jpg" width="48%" alt="Gameplay scene 3"></a>
+<a href="stay-tuned-21.jpg"><img src="stay-tuned-21.jpg" width="48%" alt="Gameplay scene 4"></a>
+<a href="stay-tuned-28.jpg"><img src="stay-tuned-28.jpg" width="48%" alt="Gameplay scene 5"></a>
+
+
 [Play in the browser](https://kevintngo.github.io/stay-tuned/) · [Watch the 35-second gameplay trailer](https://kevintngo.github.io/stay-tuned/#trailer)
 
 ![Stay Tuned. Flick peers out from a yellow corridor.](docs/opengraph.jpg)
